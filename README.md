@@ -1,5 +1,5 @@
 # VGP201Term4Summer2026
 
-dan ne messages
+Danny updating from github. Shouldn't do this
 
-I want a conflict please
+This should cause a conflict.
